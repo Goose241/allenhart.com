@@ -1,0 +1,33 @@
+{
+  "themeVersion": "4.4.0",
+  "services": [
+    { "key": "chat", "toggleKey": "chat", "label": "Chat", "hosts": ["mail.google.com"], "pathPrefixes": ["/chat"], "normalize": true },
+    { "key": "meet", "toggleKey": "meet", "label": "Meet", "hosts": ["mail.google.com"], "pathPrefixes": ["/meet"], "normalize": true },
+    { "key": "gmail", "toggleKey": "gmail", "label": "Gmail", "hosts": ["mail.google.com"], "normalizeHashes": ["#chat", "#calls", "#meet", "#spaces"] },
+    { "key": "chat", "toggleKey": "chat", "label": "Chat", "hosts": ["chat.google.com"], "normalize": true },
+    { "key": "meet", "toggleKey": "meet", "label": "Meet", "hosts": ["meet.google.com"], "normalize": true },
+    { "key": "voice", "toggleKey": "voice", "label": "Voice", "hosts": ["voice.google.com"], "normalize": true },
+    { "key": "calendar", "toggleKey": "calendar", "label": "Calendar", "hosts": ["calendar.google.com"], "normalize": true },
+    { "key": "drive", "toggleKey": "drive", "label": "Drive", "hosts": ["drive.google.com"], "normalize": false },
+    { "key": "docs", "toggleKey": "docs", "label": "Docs", "hosts": ["docs.google.com"], "normalize": false },
+    { "key": "keep", "toggleKey": "companion", "label": "Keep", "hosts": ["keep.google.com"], "normalize": true },
+    { "key": "tasks", "toggleKey": "companion", "label": "Keep", "hosts": ["tasks.google.com"], "normalize": true },
+    { "key": "contacts", "toggleKey": "companion", "label": "Keep", "hosts": ["contacts.google.com"], "normalize": true },
+    { "key": "search", "toggleKey": "search", "label": "Search", "hosts": ["www.google.com"], "pathExact": ["/"], "pathPrefixes": ["/search", "/webhp"], "normalize": false },
+    { "key": "youtube", "toggleKey": "youtube", "label": "YouTube", "hosts": ["www.youtube.com", "music.youtube.com"], "normalize": false },
+    { "key": "reddit", "toggleKey": "reddit", "label": "Reddit", "hosts": ["www.reddit.com", "old.reddit.com", "sh.reddit.com"], "normalize": false }
+  ],
+  "popupServices": [
+    { "key": "gmail", "label": "Gmail" },
+    { "key": "chat", "label": "Chat" },
+    { "key": "meet", "label": "Meet" },
+    { "key": "voice", "label": "Voice" },
+    { "key": "youtube", "label": "YouTube" },
+    { "key": "reddit", "label": "Reddit" },
+    { "key": "calendar", "label": "Calendar" },
+    { "key": "drive", "label": "Drive" },
+    { "key": "docs", "label": "Docs" },
+    { "key": "companion", "label": "Keep" },
+    { "key": "search", "label": "Search" }
+  ]
+}

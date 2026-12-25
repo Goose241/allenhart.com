@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Allen D. Hart — System Engineering, Generative AI Infrastructure, Bare-Metal Kubernetes, CTO & DevOps Engineer. View resume and contact information.">
+  <meta name="theme-color" id="themeColorMeta" content="#080d1a">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+  <title>allenhart.com — Allen D. Hart</title>
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("allenhart_theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+        var tc = document.getElementById("themeColorMeta");
+        if (tc) tc.setAttribute("content", savedTheme === "light" ? "#f3f7fd" : "#080d1a");
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/style.css?v=5">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" onclick="showView('home', event)">
+      <img class="brand-logo" src="/media/logo-header.jpg?v=3" alt="allenhart.com Neon Heart Emblem">
+      <div>
+        <h1>allenhart.com</h1>
+        <p>Allen D. Hart &bull; System Engineering &amp; DevOps</p>
+      </div>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="tab-btn active" id="nav-home" href="/" onclick="showView('home', event)">Home</a>
+      <a class="tab-btn" href="https://docs.google.com/document/export?format=pdf&id=1SoJWkd_oGDAouFYJ1zb67vE4RBAPeJe74peLcmDBXYE" target="_blank" rel="noopener">Resume (PDF)</a>
+      <a class="tab-btn" href="/projects/">Projects</a>
+      <a class="tab-btn" id="nav-contact" href="/contact" onclick="showView('contact', event)">Contact</a>
+      <button type="button" class="theme-btn" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Switch between Dark Mode and Light Mode">&#9728; Light</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HOME VIEW -->
+  <section id="view-home" class="view active" aria-label="Introduction">
+    <div class="welcome-hero">
+      <div class="welcome-copy">
+        <span class="welcome-kicker">Allen D. Hart &bull; Papillion, Nebraska</span>
+        <h2>allenhart.com</h2>
+        <p class="welcome-subtitle">System Engineering, on-premise generative AI infrastructure, bare-metal Kubernetes, and technical leadership as a CTO &amp; DevOps engineer.</p>
+        <div class="hero-actions">
+          <a class="hero-btn" href="https://docs.google.com/document/export?format=pdf&id=1SoJWkd_oGDAouFYJ1zb67vE4RBAPeJe74peLcmDBXYE" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Resume (PDF)
+          </a>
+          <a class="hero-btn magenta" href="/contact" onclick="showView('contact', event)">Contact Information</a>
+          <a class="hero-btn ghost" href="https://www.linkedin.com/in/allenhart/" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+        </div>
+      </div>
+      <div class="welcome-emblem-wrap">
+        <img class="welcome-emblem" src="/media/logo-hero.jpg?v=3" alt="Allen Hart Neon Anatomical Heart Emblem">
+      </div>
+    </div>
+
+    <article class="profile-card">
+      <div class="portrait-col">
+        <div class="portrait-frame">
+          <img src="/media/allen-portrait.jpg" alt="Allen D. Hart">
+        </div>
+        <div class="focus-pills" aria-label="Core areas of focus">
+          <span class="focus-pill">System Engineering</span>
+          <span class="focus-pill accent">Generative AI</span>
+          <span class="focus-pill">On-Premise Infrastructure</span>
+          <span class="focus-pill accent">Bare-Metal Kubernetes</span>
+          <span class="focus-pill">CTO &amp; DevOps</span>
+        </div>
+      </div>
+
+      <div class="bio-col">
+        <p class="bio-lead">I have created this web site to distribute my resume.</p>
+
+        <p>My resume provides a comprehensive view of my qualifications for employment. During my military and civilian careers I have learned the dedication, commitment and skills necessary to become an asset to your company and a valuable team member. Through my work experience, I have developed a strong background and interest in computer System Engineering. Currently my interests are in generative AI with a focus on infrastructure deployment for on-premise computer systems, and bare metal Kubernetes container management strategies.</p>
+
+        <p>I would like to continue my career as a CTO and DevOps engineer. Due to my experience and knowledge, I would make an ideal candidate for employment at your company.</p>
+
+        <p>I would appreciate the opportunity for a personal interview to discuss future employment with your company.</p>
+
+        <p>On my resume you will find a complete work history, training, and references. Please feel free to have a look and reach out with any questions.</p>
+
+        <p>I look forward to speaking with you soon.</p>
+
+        <div class="bio-signoff">
+          <div>
+            <div class="signoff-name">Allen D. Hart</div>
+            <div class="signoff-sub">me@allenhart.com &bull; Papillion, NE</div>
+          </div>
+          <div class="inline-cta-group">
+            <a class="subtle-btn" href="https://docs.google.com/document/export?format=pdf&id=1SoJWkd_oGDAouFYJ1zb67vE4RBAPeJe74peLcmDBXYE" target="_blank" rel="noopener">View Resume PDF</a>
+            <a class="subtle-btn" href="/contact" onclick="showView('contact', event)">Get in Touch &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- CONTACT VIEW -->
+  <section id="view-contact" class="view" aria-label="Contact Information">
+    <div class="contact-shell">
+      <div class="contact-card">
+        <h2>Contact Information</h2>
+        <p class="card-sub">Feel free to reach out by email, phone, or LinkedIn with any questions or interview opportunities.</p>
+
+        <div class="contact-list">
+          <div class="contact-row">
+            <div>
+              <div class="contact-label">Name</div>
+              <div class="contact-value">Allen D. Hart</div>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value"><a href="mailto:me@allenhart.com">me@allenhart.com</a></div>
+            </div>
+            <button type="button" class="copy-mini" onclick="copyText('me@allenhart.com', this)">Copy</button>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <div class="contact-label">Cell</div>
+              <div class="contact-value"><a href="tel:+14027408830">(402) 740-8830</a></div>
+            </div>
+            <button type="button" class="copy-mini" onclick="copyText('(402) 740-8830', this)">Copy</button>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <div class="contact-label">Address</div>
+              <div class="contact-value">5305 Heartland Drive<br>Papillion, NE 68133</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card accent-top">
+        <div>
+          <h2>Resume &amp; Profiles</h2>
+          <p class="card-sub">Always up to date &mdash; download the latest PDF directly or connect on LinkedIn.</p>
+          <div class="hero-actions" style="margin-top: 1rem;">
+            <a class="hero-btn" style="width: 100%; justify-content: center;" href="https://docs.google.com/document/export?format=pdf&id=1SoJWkd_oGDAouFYJ1zb67vE4RBAPeJe74peLcmDBXYE" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume (PDF)
+            </a>
+            <a class="hero-btn magenta" style="width: 100%; justify-content: center;" href="mailto:me@allenhart.com">Email Allen</a>
+            <a class="subtle-btn" style="width: 100%; justify-content: center;" href="https://www.linkedin.com/in/allenhart/" target="_blank" rel="noopener">LinkedIn Profile &#8599;</a>
+          </div>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+          <img src="/media/logo-hero.jpg?v=3" alt="Allen Hart Emblem" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <div style="font-size: 0.84rem; color: var(--muted); line-height: 1.45;">
+            Looking for the overview? <a href="/" onclick="showView('home', event)" style="color: var(--primary); font-weight: 600; text-decoration: none; white-space: nowrap;">Return to Home &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>&copy; Allen D. Hart &bull; allenhart.com</span>
+    <div class="footer-links">
+      <a class="social-pill" href="/projects/" aria-label="Projects and Downloads">Projects</a>
+      <a class="social-pill" href="mailto:me@allenhart.com" aria-label="Email Allen Hart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        me@allenhart.com
+      </a>
+      <a class="social-pill" href="https://www.linkedin.com/in/allenhart/" target="_blank" rel="noopener" aria-label="Allen Hart on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function syncThemeButton() {
+    var cur = document.documentElement.getAttribute("data-theme") || "dark";
+    var btn = document.getElementById("themeToggleBtn");
+    if (btn) btn.innerHTML = cur === "dark" ? "&#9728; Light" : "&#9790; Dark";
+    var tc = document.getElementById("themeColorMeta");
+    if (tc) tc.setAttribute("content", cur === "light" ? "#f3f7fd" : "#080d1a");
+  }
+
+  function toggleTheme() {
+    var cur = document.documentElement.getAttribute("data-theme") || "dark";
+    var next = cur === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("allenhart_theme", next); } catch (e) {}
+    syncThemeButton();
+  }
+
+  function showView(name, evt, pushUrl) {
+    if (evt) evt.preventDefault();
+    var target = name === "contact" ? "contact" : "home";
+    document.getElementById("view-home").classList.toggle("active", target === "home");
+    document.getElementById("view-contact").classList.toggle("active", target === "contact");
+    document.getElementById("nav-home").classList.toggle("active", target === "home");
+    document.getElementById("nav-contact").classList.toggle("active", target === "contact");
+    document.title = target === "contact" ? "allenhart.com — Contact" : "allenhart.com — Allen D. Hart";
+    if (pushUrl !== false && window.history && window.history.pushState) {
+      var nextPath = target === "contact" ? "/contact" : "/";
+      if (window.location.pathname !== nextPath) {
+        try { window.history.pushState({ view: target }, "", nextPath); } catch (e) {}
+      }
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function copyText(val, btn) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(val).then(function () {
+        var orig = btn.textContent;
+        btn.textContent = "Copied!";
+        btn.classList.add("copied");
+        setTimeout(function () {
+          btn.textContent = orig;
+          btn.classList.remove("copied");
+        }, 1600);
+      });
+    }
+  }
+
+  function routeFromLocation() {
+    var p = (window.location.pathname || "/").toLowerCase();
+    var h = (window.location.hash || "").toLowerCase();
+    if (p.indexOf("/contact") === 0 || h === "#contact") {
+      showView("contact", null, false);
+    } else {
+      showView("home", null, false);
+    }
+  }
+
+  window.addEventListener("popstate", routeFromLocation);
+  syncThemeButton();
+  routeFromLocation();
+</script>
+</body>
+</html>

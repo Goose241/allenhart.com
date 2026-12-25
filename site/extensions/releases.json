@@ -1,0 +1,35 @@
+{
+  "publishedAt": "2026-12-24T22:46:54.936Z",
+  "pageUrl": "https://www.allenhart.com/extensions/",
+  "updatesXmlUrl": "https://www.allenhart.com/extensions/updates.xml",
+  "chromeTheme": {
+    "id": "ejhnanheekcaldejlflkbpmoajoekncp",
+    "name": "Hart Midnight Neon — Chrome Theme",
+    "version": "1.0.6",
+    "description": "Deep midnight navy Chrome browser theme with electric cyan, cobalt, and hot magenta accents by allenhart.com.",
+    "crxUrl": "https://www.allenhart.com/extensions/allenhart-chrome-theme.crx",
+    "zipUrl": "https://www.allenhart.com/extensions/allenhart-chrome-theme.zip",
+    "crxBytes": 2700887,
+    "zipBytes": 2700294,
+    "notes": "v1.0.6: High-contrast active tab (#1d2e52 slate-navy + #00e5ff electric cyan title) over a deeper obsidian tab strip (#050812) with recessed omnibox (#0b1326)."
+  },
+  "googleSuite": {
+    "id": "pacmfimmkdmghagjlhjkpinfieccdcbj",
+    "name": "Hart Midnight Neon",
+    "version": "4.4.0",
+    "description": "Self-updating Midnight Neon theme suite for Gmail, Chat, Meet, Voice, YouTube, Reddit, Calendar, Drive, Docs, Keep, Search — plus Chrome browser theme controls.",
+    "crxUrl": "https://www.allenhart.com/extensions/allenhart-google-suite.crx",
+    "zipUrl": "https://www.allenhart.com/extensions/allenhart-google-suite.zip",
+    "crxBytes": 177794,
+    "zipBytes": 177201,
+    "liveThemeVersion": "4.4.0",
+    "minCoreVersion": "4.0.0",
+    "liveCssUrl": "https://www.allenhart.com/extensions/google-suite/live-styles.css",
+    "liveCssHash": "91d68aa8f8ac",
+    "liveConfigUrl": "https://www.allenhart.com/extensions/google-suite/live-config.json",
+    "liveConfigHash": "a164357ea891",
+    "userCssUrl": "https://www.allenhart.com/extensions/google-suite/allenhart-google.user.css",
+    "wallpaperUrl": "https://www.allenhart.com/extensions/google-suite/allenhart-gmail-wallpaper.png",
+    "notes": "Hart Midnight Neon v4.4.0: Self-Update button now checks & installs Chrome Browser Theme updates on disk via native helper (com.allenhart.midnight_neon) and copies chrome://restart to apply cleanly across all windows."
+  }
+}

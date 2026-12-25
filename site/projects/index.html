@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Selected software projects, visual previews, and public downloads by Allen D. Hart.">
+  <meta name="theme-color" id="themeColorMeta" content="#080d1a">
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+  <title>allenhart.com — Projects</title>
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("allenhart_theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+        var tc = document.getElementById("themeColorMeta");
+        if (tc) tc.setAttribute("content", savedTheme === "light" ? "#f3f7fd" : "#080d1a");
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/style.css?v=5">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <img class="brand-logo" src="/media/logo-header.jpg?v=3" alt="allenhart.com Neon Heart Emblem">
+      <div>
+        <h1>allenhart.com</h1>
+        <p>Allen D. Hart &bull; System Engineering &amp; DevOps</p>
+      </div>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="tab-btn" href="/">Home</a>
+      <a class="tab-btn" href="https://docs.google.com/document/export?format=pdf&id=1SoJWkd_oGDAouFYJ1zb67vE4RBAPeJe74peLcmDBXYE" target="_blank" rel="noopener">Resume (PDF)</a>
+      <a class="tab-btn active" href="/projects/">Projects</a>
+      <a class="tab-btn" href="/contact">Contact</a>
+      <button type="button" class="theme-btn" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Switch between Dark Mode and Light Mode">&#9728; Light</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="view active" aria-label="Projects and Downloads">
+    <div class="welcome-hero">
+      <div class="welcome-copy">
+        <span class="welcome-kicker">Portfolio &amp; Public Downloads &bull; Allen D. Hart</span>
+        <h2>Projects</h2>
+        <p class="welcome-subtitle">Visual previews of personal apps, wearables, edge web applications, and cross-platform themes &mdash; along with standalone downloads you can try. Click any preview to enlarge.</p>
+        <div class="hero-actions">
+          <a class="hero-btn" href="#downloads">Public Downloads &darr;</a>
+          <a class="hero-btn magenta" href="https://docs.google.com/document/export?format=pdf&id=1SoJWkd_oGDAouFYJ1zb67vE4RBAPeJe74peLcmDBXYE" target="_blank" rel="noopener">Resume (PDF)</a>
+          <a class="hero-btn ghost" href="/contact">Contact</a>
+        </div>
+      </div>
+      <div class="welcome-emblem-wrap">
+        <img class="welcome-emblem" src="/media/logo-hero.jpg?v=3" alt="Allen Hart Neon Anatomical Heart Emblem">
+      </div>
+    </div>
+
+    <!-- SELECTED PROJECTS -->
+    <div class="section-head">
+      <div>
+        <h3>Selected Projects</h3>
+        <p>Personal software builds across desktop browsers, Android, Wear OS, and Cloudflare's edge network.</p>
+      </div>
+    </div>
+
+    <div class="portfolio-grid">
+      <!-- Hart Midnight Neon Design System -->
+      <article class="project-card accent-top">
+        <button type="button" class="card-media" onclick="openLightbox('/media/projects/project-midnight-neon.png?v=1', 'Hart Midnight Neon Suite — Chrome, Web Extension &amp; Android')" aria-label="Enlarge Hart Midnight Neon Suite preview">
+          <img src="/media/projects/project-midnight-neon.png?v=1" alt="Hart Midnight Neon Suite running across Chrome browser, extension popup, and Android lock screen">
+          <span class="card-media-hint">Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div>
+            <div class="project-top">
+              <span class="project-badge magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+              </span>
+              <div>
+                <h4 class="project-title">Hart Midnight Neon Suite</h4>
+                <p class="project-kicker">Design System &amp; Cross-Platform Themes</p>
+              </div>
+            </div>
+            <p class="project-desc" style="margin-top: 0.8rem;">A unified dark-mode visual system pairing deep midnight navy with electric cyan, cobalt, and hot magenta accents &mdash; packaged for Google Chrome, popular web apps, Windows 11, Windows Terminal, and Android.</p>
+          </div>
+          <div class="project-foot">
+            <div class="focus-pills">
+              <span class="focus-pill accent">Design System</span>
+              <span class="focus-pill">Chrome</span>
+              <span class="focus-pill">Windows 11</span>
+            </div>
+            <a class="project-link" href="#downloads">Downloads &darr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Hart Launcher -->
+      <article class="project-card">
+        <button type="button" class="card-media" onclick="openLightbox('/media/projects/project-hart-launcher.png?v=1', 'Hart Launcher — Home Screen &amp; 5-Tab App Drawer')" aria-label="Enlarge Hart Launcher preview">
+          <img src="/media/projects/project-hart-launcher.png?v=1" alt="Hart Launcher custom Android home screen with 3x3 circular folders and 5-tab app drawer with A-Z scrubber">
+          <span class="card-media-hint">Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div>
+            <div class="project-top">
+              <span class="project-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              </span>
+              <div>
+                <h4 class="project-title">Hart Launcher</h4>
+                <p class="project-kicker">Custom Android Home Launcher</p>
+              </div>
+            </div>
+            <p class="project-desc" style="margin-top: 0.8rem;">A native Android home screen launcher built in Kotlin and Jetpack Compose, featuring circular 3&times;3 folder previews, live notification badges, a 5-tab app drawer with an A&ndash;Z scrubber, and custom icon pack support.</p>
+          </div>
+          <div class="project-foot">
+            <div class="focus-pills">
+              <span class="focus-pill">Kotlin</span>
+              <span class="focus-pill accent">Jetpack Compose</span>
+              <span class="focus-pill">Android</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Wear OS Watch Face & Companion -->
+      <article class="project-card accent-top">
+        <button type="button" class="card-media" onclick="openLightbox('/media/projects/project-watchface.png?v=1', 'Wear OS Watch Face — Midnight Neon &amp; Auto Game Day Modes')" aria-label="Enlarge Wear OS Watch Face preview">
+          <img src="/media/projects/project-watchface.png?v=1" alt="Custom Wear OS watch face showing Midnight Neon mode, Auto Game Day mode, and wearable style presets">
+          <span class="card-media-hint">Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div>
+            <div class="project-top">
+              <span class="project-badge magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6"/><polyline points="12 10 12 12 13.5 13.5"/><path d="M16.13 7.66 15 3H9L7.87 7.66"/><path d="M7.87 16.34 9 21h6l1.13-4.66"/></svg>
+              </span>
+              <div>
+                <h4 class="project-title">Wear OS Watch Face &amp; Companion</h4>
+                <p class="project-kicker">Wearable UI &amp; Serverless Data Provider</p>
+              </div>
+            </div>
+            <p class="project-desc" style="margin-top: 0.8rem;">A custom Wear OS watch face with selectable color themes and automatic game-day styling, paired with a lightweight cloud companion for live updates and crisp always-on readability.</p>
+          </div>
+          <div class="project-foot">
+            <div class="focus-pills">
+              <span class="focus-pill accent">Wear OS</span>
+              <span class="focus-pill">Android</span>
+              <span class="focus-pill">Serverless</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Cloudflare Edge Web Applications -->
+      <article class="project-card">
+        <button type="button" class="card-media" onclick="openLightbox('/media/projects/project-edge-web.png?v=1', 'Cloudflare Edge Web Applications — Dark &amp; Light Responsive UI')" aria-label="Enlarge Cloudflare Edge Web Applications preview">
+          <img src="/media/projects/project-edge-web.png?v=1" alt="Side-by-side Dark Mode and Light Mode views of responsive Cloudflare Pages and Workers web applications">
+          <span class="card-media-hint">Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div>
+            <div class="project-top">
+              <span class="project-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </span>
+              <div>
+                <h4 class="project-title">Cloudflare Edge Web Applications</h4>
+                <p class="project-kicker">Static-First Sites &amp; Personal Utilities</p>
+              </div>
+            </div>
+            <p class="project-desc" style="margin-top: 0.8rem;">Fast, responsive web applications and personal utilities deployed on Cloudflare Pages, Workers, and edge storage &mdash; built for low latency, simple maintenance, and synced dark/light theming.</p>
+          </div>
+          <div class="project-foot">
+            <div class="focus-pills">
+              <span class="focus-pill">Cloudflare Pages</span>
+              <span class="focus-pill">Workers</span>
+              <span class="focus-pill accent">Edge Storage</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- PUBLIC DOWNLOADS -->
+    <div class="section-head" id="downloads">
+      <div>
+        <h3>Public Downloads</h3>
+        <p>Standalone packages from the Hart Midnight Neon theme suite &mdash; clean, self-contained downloads with no account or configuration keys required.</p>
+      </div>
+    </div>
+
+    <div class="downloads-grid">
+      <!-- Chrome Theme -->
+      <article class="download-card">
+        <button type="button" class="card-media" onclick="openLightbox('/media/projects/download-chrome-theme.png?v=1', 'Chrome Browser Theme — Midnight Neon Preview')" aria-label="Enlarge Chrome Browser Theme preview">
+          <img src="/media/projects/download-chrome-theme.png?v=1" alt="Preview of the Midnight Neon Chrome browser theme showing obsidian tab strip, electric cyan active tab, and New Tab wallpaper">
+          <span class="card-media-hint">Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div>
+            <div class="download-head">
+              <h4>Chrome Browser Theme</h4>
+              <div class="download-meta">
+                <span class="focus-pill" id="chrome-ver">v1.0.6</span>
+                <span class="focus-pill accent">Chrome</span>
+              </div>
+            </div>
+            <p class="download-desc" style="margin-top: 0.75rem;">Deep midnight navy window frame, cyan-to-magenta accent hairline, elevated toolbar, distinct Incognito tint, and a 2560&times;1440 New Tab wallpaper.</p>
+          </div>
+          <div>
+            <p class="download-note" style="margin-bottom: 0.75rem;">Unzip and load via <code>chrome://extensions</code> with Developer mode enabled.</p>
+            <div class="download-actions">
+              <a class="hero-btn" href="/extensions/allenhart-chrome-theme.zip" download>Download Theme (.zip)</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Web Extension -->
+      <article class="download-card accent-top">
+        <button type="button" class="card-media" onclick="openLightbox('/media/projects/download-web-extension.png?v=1', 'Hart Midnight Neon Extension — Live Popup &amp; Workspace Preview')" aria-label="Enlarge Hart Midnight Neon Extension preview">
+          <img src="/media/projects/download-web-extension.png?v=1" alt="Preview of the Hart Midnight Neon web extension popup with per-site toggles over a themed dark workspace">
+          <span class="card-media-hint">Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div>
+            <div class="download-head">
+              <h4>Hart Midnight Neon Extension</h4>
+              <div class="download-meta">
+                <span class="focus-pill" id="suite-ver">v4.4.0</span>
+                <span class="focus-pill accent">Chrome</span>
+              </div>
+            </div>
+            <p class="download-desc" style="margin-top: 0.75rem;">Applies the Midnight Neon dark palette across popular web apps and workspace tools with quick per-site toggles in a compact toolbar popup.</p>
+          </div>
+          <div>
+            <p class="download-note" style="margin-bottom: 0.75rem;">Unzip and load via <code>chrome://extensions</code> with Developer mode enabled.</p>
+            <div class="download-actions">
+              <a class="hero-btn magenta" href="/extensions/allenhart-google-suite.zip" download>Download Extension (.zip)</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Windows 11 Theme Packs -->
+      <article class="download-card">
+        <button type="button" class="card-media" onclick="openLightbox('/media/projects/download-windows11.png?v=1', 'Windows 11 Theme Packs &amp; Windows Terminal Scheme')" aria-label="Enlarge Windows 11 Theme Packs preview">
+          <img src="/media/projects/download-windows11.png?v=1" alt="Preview of Windows 11 Midnight Neon 4K desktop wallpaper, Windows Terminal color palette, and dark taskbar">
+          <span class="card-media-hint">Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div>
+            <div class="download-head">
+              <h4>Windows 11 Theme Packs</h4>
+              <div class="download-meta">
+                <span class="focus-pill">4K UHD</span>
+                <span class="focus-pill accent">Windows 11</span>
+              </div>
+            </div>
+            <p class="download-desc" style="margin-top: 0.75rem;">Native dark-mode theme packs featuring custom 4K Midnight Neon wallpapers, cyan or hot magenta accents, and a matching Windows Terminal color scheme.</p>
+          </div>
+          <div>
+            <p class="download-note" style="margin-bottom: 0.75rem;">Double-click either <code>.deskthemepack</code> file to apply in Windows 11.</p>
+            <div class="download-actions">
+              <a class="hero-btn" href="/extensions/windows11/allenhart-midnight-neon.deskthemepack" download>Cyan Pack</a>
+              <a class="hero-btn magenta" href="/extensions/windows11/allenhart-midnight-neon-magenta.deskthemepack" download>Magenta Pack</a>
+              <a class="subtle-btn" href="/extensions/windows11/allenhart-windows-terminal.json" download>Terminal JSON</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Android OLED Wallpaper -->
+      <article class="download-card accent-top">
+        <button type="button" class="card-media" onclick="openLightbox('/media/projects/download-android-wallpaper.png?v=1', 'Android OLED Wallpaper — 1440x3200 QHD+ Preview')" aria-label="Enlarge Android OLED Wallpaper preview">
+          <img src="/media/projects/download-android-wallpaper.png?v=1" alt="Preview of the Android OLED portrait wallpaper on a phone lock screen with the 3D neon heart centered cleanly below the clock">
+          <span class="card-media-hint">Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div>
+            <div class="download-head">
+              <h4>Android OLED Wallpaper</h4>
+              <div class="download-meta">
+                <span class="focus-pill">1440&times;3200</span>
+                <span class="focus-pill accent">9:20 Portrait</span>
+              </div>
+            </div>
+            <p class="download-desc" style="margin-top: 0.75rem;">High-contrast OLED portrait wallpaper featuring the Midnight Neon emblem on pure midnight navy, framed cleanly below the lock-screen clock.</p>
+          </div>
+          <div>
+            <p class="download-note" style="margin-bottom: 0.75rem;">Download on your phone and set from Photos or Gallery.</p>
+            <div class="download-actions">
+              <a class="hero-btn magenta" href="/extensions/android/allenhart-android-wallpaper.png" download>Download PNG</a>
+              <a class="subtle-btn" href="/extensions/android/allenhart-android-wallpaper.jpg" download>Download JPG</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<!-- Preview Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" onclick="if (event.target === this) closeLightbox();">
+  <div class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="">
+    <div class="lightbox-bar">
+      <span id="lightboxCaption"></span>
+      <button type="button" class="lightbox-close" onclick="closeLightbox()">Close &times;</button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>&copy; Allen D. Hart &bull; allenhart.com</span>
+    <div class="footer-links">
+      <a class="social-pill" href="/">Home</a>
+      <a class="social-pill" href="/projects/">Projects</a>
+      <a class="social-pill" href="/contact">Contact</a>
+      <a class="social-pill" href="mailto:me@allenhart.com" aria-label="Email Allen Hart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        me@allenhart.com
+      </a>
+      <a class="social-pill" href="https://www.linkedin.com/in/allenhart/" target="_blank" rel="noopener" aria-label="Allen Hart on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function syncThemeButton() {
+    var cur = document.documentElement.getAttribute("data-theme") || "dark";
+    var btn = document.getElementById("themeToggleBtn");
+    if (btn) btn.innerHTML = cur === "dark" ? "&#9728; Light" : "&#9790; Dark";
+    var tc = document.getElementById("themeColorMeta");
+    if (tc) tc.setAttribute("content", cur === "light" ? "#f3f7fd" : "#080d1a");
+  }
+
+  function toggleTheme() {
+    var cur = document.documentElement.getAttribute("data-theme") || "dark";
+    var next = cur === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("allenhart_theme", next); } catch (e) {}
+    syncThemeButton();
+  }
+
+  function openLightbox(src, caption) {
+    var lb = document.getElementById("lightbox");
+    var img = document.getElementById("lightboxImg");
+    var cap = document.getElementById("lightboxCaption");
+    if (!lb || !img || !cap) return;
+    img.src = src;
+    img.alt = caption;
+    cap.textContent = caption;
+    lb.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    var lb = document.getElementById("lightbox");
+    if (!lb) return;
+    lb.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeLightbox();
+  });
+
+  syncThemeButton();
+
+  fetch("/extensions/releases.json")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) {
+      if (!data) return;
+      if (data.chromeTheme && data.chromeTheme.version) {
+        var cv = document.getElementById("chrome-ver");
+        if (cv) cv.textContent = "v" + data.chromeTheme.version;
+      }
+      if (data.googleSuite && data.googleSuite.version) {
+        var sv = document.getElementById("suite-ver");
+        if (sv) sv.textContent = "v" + data.googleSuite.version;
+      }
+    })
+    .catch(function () {});
+</script>
+</body>
+</html>

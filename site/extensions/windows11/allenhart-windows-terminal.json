@@ -1,0 +1,23 @@
+{
+  "name": "allenhart.com — Midnight Neon",
+  "background": "#080D1A",
+  "foreground": "#EEF4FF",
+  "cursorColor": "#00E5FF",
+  "selectionBackground": "#1D2E52",
+  "black": "#0F172B",
+  "red": "#FF2A85",
+  "green": "#22D3A6",
+  "yellow": "#FBBF24",
+  "blue": "#3B82F6",
+  "purple": "#C026D3",
+  "cyan": "#00D9FF",
+  "white": "#CEDBF0",
+  "brightBlack": "#526582",
+  "brightRed": "#FF4FA0",
+  "brightGreen": "#4DE8B8",
+  "brightYellow": "#FDE047",
+  "brightBlue": "#60A5FA",
+  "brightPurple": "#FF85BC",
+  "brightCyan": "#4DE8FF",
+  "brightWhite": "#FFFFFF"
+}
